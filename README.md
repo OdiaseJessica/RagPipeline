@@ -1,5 +1,3 @@
-# RagPipeline
-
 # Document Q&A Pipeline (Retrieval-Augmented Generation)
 
 Answering questions about loan documents (PDFs) by pulling out the relevant text and summarizing it.
